@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="architectural-premium"] {
+  --bw-bg-midnight: #08090B;
+  --bw-bg-deep: #101114;
+  --bw-bg-surface: rgba(25, 26, 30, 0.84);
+  --bw-bg-surface-solid: #191A1E;
+  --bw-bg-elevated: rgba(33, 35, 41, 0.9);
+  --bw-accent: #E32636;
+  --bw-accent-dark: #941824;
+  --bw-accent-soft: rgba(227, 38, 54, 0.14);
+  --bw-text-primary: #FFFFFF;
+  --bw-text-muted: #A5A5A5;
+  --bw-border: #303238;
+  --bw-border-strong: rgba(255, 255, 255, 0.16);
+  --bw-radius: 12px;
+  --bw-radius-sm: 8px;
+  --bw-card-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+  --bw-card-border-width: 1px;
+  --bw-sidebar-width: 260px;
+}
+
+[data-theme="industrial-command"] {
+  --bw-bg-midnight: #07080A;
+  --bw-bg-deep: #0E1014;
+  --bw-bg-surface: rgba(20, 22, 27, 0.94);
+  --bw-bg-surface-solid: #14161B;
+  --bw-bg-elevated: #1C1F26;
+  --bw-accent: #E32636;
+  --bw-accent-dark: #941824;
+  --bw-accent-soft: rgba(227, 38, 54, 0.2);
+  --bw-text-primary: #FFFFFF;
+  --bw-text-muted: #9FA4B0;
+  --bw-border: #2C303A;
+  --bw-border-strong: rgba(227, 38, 54, 0.45);
+  --bw-radius: 6px;
+  --bw-radius-sm: 4px;
+  --bw-card-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  --bw-card-border-width: 1px;
+  --bw-sidebar-width: 232px;
+}
+
+[data-theme="neo-brutalist"] {
+  --bw-bg-midnight: #0B0B0D;
+  --bw-bg-deep: #121317;
+  --bw-bg-surface: #18191E;
+  --bw-bg-surface-solid: #18191E;
+  --bw-bg-elevated: #20222A;
+  --bw-accent: #E32636;
+  --bw-accent-dark: #941824;
+  --bw-accent-soft: rgba(227, 38, 54, 0.22);
+  --bw-text-primary: #FFFFFF;
+  --bw-text-muted: #B6B6BE;
+  --bw-border: #464952;
+  --bw-border-strong: #E32636;
+  --bw-radius: 0px;
+  --bw-radius-sm: 0px;
+  --bw-card-shadow: 4px 4px 0px #E32636;
+  --bw-card-border-width: 2px;
+  --bw-sidebar-width: 252px;
+}
+
+[data-theme="minimal-enterprise"] {
+  --bw-bg-midnight: #0C0D10;
+  --bw-bg-deep: #121317;
+  --bw-bg-surface: rgba(24, 26, 31, 0.9);
+  --bw-bg-surface-solid: #181A1F;
+  --bw-bg-elevated: #20232A;
+  --bw-accent: #D93846;
+  --bw-accent-dark: #8B1D28;
+  --bw-accent-soft: rgba(217, 56, 70, 0.1);
+  --bw-text-primary: #F7F8FA;
+  --bw-text-muted: #9CA3AF;
+  --bw-border: #272930;
+  --bw-border-strong: rgba(255, 255, 255, 0.12);
+  --bw-radius: 10px;
+  --bw-radius-sm: 6px;
+  --bw-card-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  --bw-card-border-width: 1px;
+  --bw-sidebar-width: 248px;
+}
+
+html,
+body {
+  background-color: var(--bw-bg-midnight);
+  color: var(--bw-text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Manrope', system-ui, sans-serif;
+}
+
+.font-tech {
+  font-family: 'Manrope', 'Inter', sans-serif;
+}
+
+/* Layered architectural backgrounds */
+.bw-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bw-blueprint-pattern {
+  background-image:
+    linear-gradient(to right, rgba(227, 38, 54, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(227, 38, 54, 0.06) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+
+.bw-ambient-graphite {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(227, 38, 54, 0.14), transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(148, 24, 36, 0.12), transparent 46%),
+    linear-gradient(160deg, var(--bw-bg-deep) 0%, var(--bw-bg-midnight) 100%);
+}
+
+.bw-card {
+  background: var(--bw-bg-surface);
+  border: var(--bw-card-border-width) solid var(--bw-border);
+  border-radius: var(--bw-radius);
+  box-shadow: var(--bw-card-shadow);
+  backdrop-filter: blur(12px);
+}
+
+.bw-card-interactive {
+  background: var(--bw-bg-surface);
+  border: var(--bw-card-border-width) solid var(--bw-border);
+  border-radius: var(--bw-radius);
+  box-shadow: var(--bw-card-shadow);
+  backdrop-filter: blur(12px);
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.bw-card-interactive:hover {
+  border-color: var(--bw-accent);
+  transform: translateY(-2px);
+}
+
+.bw-input {
+  background: rgba(12, 13, 17, 0.85);
+  border: 1px solid var(--bw-border);
+  border-radius: var(--bw-radius-sm);
+  color: var(--bw-text-primary);
+  padding: 0.575rem 0.75rem;
+  font-size: 0.875rem;
+  width: 100%;
+  outline: none;
+  transition: border-color 150ms ease;
+}
+
+.bw-input:focus {
+  border-color: var(--bw-accent);
+}
+
+.bw-btn-primary {
+  background: var(--bw-accent);
+  color: #ffffff;
+  border-radius: var(--bw-radius-sm);
+  font-weight: 600;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.bw-btn-primary:hover {
+  background: var(--bw-accent-dark);
+}
+
+.bw-btn-secondary {
+  background: var(--bw-bg-elevated);
+  color: var(--bw-text-primary);
+  border: 1px solid var(--bw-border);
+  border-radius: var(--bw-radius-sm);
+  font-weight: 500;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.bw-btn-secondary:hover {
+  border-color: var(--bw-accent);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bw-bg-midnight);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bw-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bw-accent);
+}
